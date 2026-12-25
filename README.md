@@ -10,7 +10,7 @@
 
 
 
-**Mainframe** · `z/OS` · `TSO/ISPF` · `COBOL` · `JCL` · `HLASM` · `Zowe` · `RACF` · `CA Top Secret`
+**Mainframe** · `z/OS` · `TSO/ISPF` · `COBOL` · `JCL` · `HLASM` · `Zowe` · `RACF` · `CA Top Secret` · `Endevor` · `Bridge for Git`
 
 **Languages & tools** · ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
